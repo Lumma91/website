@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.className+=' js'</script>
+<title>Aviso de privacidad · Lumma</title>
+<meta name="description" content="Qué datos recoge lummacreative.com, para qué se usan, con quién se comparten y cómo ejercer tus derechos.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.lummacreative.com/privacidad">
+<meta property="og:title" content="Aviso de privacidad · Lumma">
+<meta property="og:description" content="Qué datos recoge lummacreative.com, para qué se usan y con quién se comparten.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.lummacreative.com/privacidad">
+<meta property="og:site_name" content="Lumma">
+<meta property="og:image" content="https://www.lummacreative.com/assets/images/og-lumma.jpg">
+
+<!-- Esta página no lleva píxel ni analítica a propósito: es donde se explica
+     la medición, y medir a quien viene a leerla sería incoherente. Tampoco
+     la necesita Meta para revisarla. -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<style>
+:root{
+  --bg:#080808; --surface:#111111; --card:#161616;
+  --hair:rgba(255,255,255,.09);
+  --green:#CCFF00; --pink:#E6007E;
+  --white:#FFFFFF; --text-light:#D4D0CA; --muted:#A39E97; --gray:#8A8A8A;
+  --sans:'Plus Jakarta Sans',-apple-system,sans-serif;
+  --serif:'Instrument Serif',Georgia,serif;
+  --pad:clamp(20px,5vw,72px); --max-w:1240px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--text-light);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--pink);color:#fff}
+a{color:var(--green)}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 var(--pad)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px var(--pad);background:rgba(8,8,8,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--hair)}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.logo b{font-size:17px;font-weight:800;letter-spacing:.14em;color:var(--white)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang-pill{font-size:12px;font-weight:700;letter-spacing:.04em;padding:9px 14px;border-radius:999px;border:1px solid var(--hair);background:transparent;color:var(--text-light);cursor:pointer;font-family:var(--sans);transition:all .2s}
+.lang-pill:hover{border-color:var(--green);color:var(--green)}
+.nav-cta{background:var(--green);color:var(--bg);font-size:13px;font-weight:700;padding:11px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .2s}
+.nav-cta:hover{transform:translateY(-2px)}
+@media(max-width:700px){.lang-pill{padding:8px 11px;font-size:11px}}
+
+/* cabecera */
+.head{padding:clamp(48px,7vw,86px) 0 clamp(28px,4vw,40px);border-bottom:1px solid var(--hair)}
+.head h1{font-size:clamp(32px,5vw,58px);font-weight:800;line-height:1.05;letter-spacing:-.03em;color:var(--white)}
+.head h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0;color:var(--green)}
+.dates{margin-top:18px;font-size:13px;color:var(--gray)}
+.dates b{color:var(--text-light);font-weight:600}
+
+/* columna de lectura */
+.doc{padding:clamp(34px,5vw,56px) 0 clamp(56px,8vw,96px)}
+.doc-inner{max-width:760px}
+.doc h2{margin-top:clamp(34px,4.6vw,52px);font-size:clamp(20px,2.4vw,27px);font-weight:800;letter-spacing:-.02em;line-height:1.2;color:var(--white)}
+.doc h2:first-child{margin-top:0}
+.doc h3{margin-top:26px;font-size:16px;font-weight:800;color:var(--white)}
+.doc p{margin-top:14px}
+.doc ul{margin:14px 0 0;padding-left:0;list-style:none}
+.doc li{position:relative;padding-left:20px;margin-top:9px}
+.doc li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.doc b{color:var(--white);font-weight:700}
+.doc a{text-decoration:underline;text-underline-offset:3px}
+
+/* la tabla de terceros, que en móvil se convierte en fichas */
+.tbl{margin-top:20px;border:1px solid var(--hair);border-radius:16px;overflow:hidden}
+.tr{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 18px;border-top:1px solid var(--hair)}
+.tr:first-child{border-top:none}
+@media(min-width:720px){.tr{grid-template-columns:200px 1fr;gap:20px;align-items:baseline}}
+.tr-k{font-size:14px;font-weight:800;color:var(--white)}
+.tr-v{font-size:14.5px;line-height:1.6;color:var(--text-light)}
+.tr-v a{color:var(--green)}
+
+.note{margin-top:22px;background:var(--card);border:1px solid var(--hair);border-left:3px solid var(--green);border-radius:0 14px 14px 0;padding:18px 20px;font-size:14.5px;line-height:1.65}
+.note b{color:var(--white)}
+
+footer{padding:34px 0 44px;border-top:1px solid var(--hair)}
+.footer-inner{max-width:var(--max-w);margin:0 auto;padding:0 var(--pad);display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.footer-nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.footer-nav a{font-size:12.5px;font-weight:600;color:var(--text-light);text-decoration:none}
+.footer-nav a:hover{color:var(--green)}
+.meta{font-size:12px;color:var(--gray)}
+.meta a{color:var(--text-light);text-decoration:none}
+
+[hidden]{display:none !important}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="index.html" aria-label="Lumma">
+    <svg width="46" height="22" viewBox="0 0 60 24" aria-hidden="true"><circle cx="11" cy="12" r="11" fill="#CCFF00"/><circle cx="23" cy="12" r="11" fill="#E6007E"/><circle cx="17" cy="12" r="3.2" fill="#080808"/></svg>
+    <b>LUMMA</b>
+  </a>
+  <div class="nav-right">
+    <button id="lang-btn" class="lang-pill" type="button" aria-label="Cambiar idioma / Switch language">EN</button>
+    <a class="nav-cta" href="conversacion.html">Conversación</a>
+  </div>
+</nav>
+
+<!-- ═══ ESPAÑOL ═══════════════════════════════════════════════════════════
+     Esta página no usa el diccionario por selector del resto del sitio. Un
+     texto legal es largo y literal: una frase desplazada por un array que no
+     divide cambiaría lo que dice. Aquí van los dos textos completos en el
+     HTML y se enseña uno. Además deja ambas versiones legibles para quien
+     revise la página sin ejecutar JavaScript. -->
+<div id="es" lang="es">
+  <header class="head">
+    <div class="container doc-inner">
+      <h1>Aviso de <em>privacidad</em></h1>
+      <p class="dates"><b>Última actualización:</b> 28 de noviembre de 2026 · <b>Vigente desde:</b> 28 de noviembre de 2026</p>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="container doc-inner">
+
+      <h2>Quién es responsable de tus datos</h2>
+      <p>Este sitio, <b>lummacreative.com</b>, lo opera <b>CE Global Solutions LLC</b>, una sociedad de responsabilidad limitada constituida en el estado de Florida (Estados Unidos). <b>Lumma</b> y <b>Lumma Films</b> son nombres comerciales de esa misma empresa.</p>
+      <p>En este documento, «nosotros» significa CE Global Solutions LLC.</p>
+      <ul>
+        <li>Correo: <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a></li>
+        <li>Ubicación: Miami, Florida, Estados Unidos</li>
+      </ul>
+
+      <h2>Qué datos recogemos</h2>
+
+      <h3>Los que nos das tú</h3>
+      <p>Cuando rellenas uno de los formularios del sitio nos facilitas, según el formulario:</p>
+      <ul>
+        <li><b>Nombre</b> y <b>nombre de tu empresa o marca</b>.</li>
+        <li><b>Correo electrónico</b> y <b>teléfono</b>.</li>
+        <li><b>El presupuesto o la inversión mensual</b> que tienes prevista, elegida de entre unos rangos.</li>
+        <li><b>El tipo de pieza</b> que te interesa y una <b>descripción de tu proyecto</b>, cuando el formulario los pide.</li>
+        <li>En la página de la oferta, la confirmación de que sería la <b>primera vez</b> que trabajas con nosotros.</li>
+      </ul>
+      <p>Son los únicos campos. No pedimos documentos de identidad, datos bancarios ni medios de pago a través del sitio.</p>
+
+      <h3>Los que se recogen solos mientras navegas</h3>
+      <ul>
+        <li><b>Datos técnicos y de navegación:</b> dirección IP, tipo de navegador y dispositivo, idioma, páginas que visitas y tiempo que pasas en ellas.</li>
+        <li><b>Cómo llegaste:</b> los parámetros de campaña de la dirección (los llamados UTM) y, si no los hay, el sitio desde el que viniste. Esto nos dice si llegaste por un anuncio, por una búsqueda o por una recomendación.</li>
+        <li><b>Qué haces en la página:</b> clics en botones de acción, si empiezas a rellenar un formulario, si lo envías y si abres un vídeo.</li>
+      </ul>
+
+      <h2>Para qué los usamos</h2>
+      <ul>
+        <li><b>Responderte.</b> Para contactarte y coordinar la videollamada que has pedido.</li>
+        <li><b>Preparar esa conversación.</b> El presupuesto previsto y la descripción del proyecto nos sirven para llegar con algo pensado y decirte si podemos ayudarte.</li>
+        <li><b>Entender qué funciona.</b> Saber qué páginas se leen y en qué punto se abandona un formulario para mejorarlo.</li>
+        <li><b>Medir y orientar nuestra publicidad.</b> Saber qué anuncios traen conversaciones reales, y mostrar anuncios a personas con intereses parecidos.</li>
+      </ul>
+      <p>No vendemos tus datos. No los cedemos a terceros para que te vendan sus propios productos.</p>
+
+      <h2>Con quién se comparten</h2>
+      <p>Para funcionar, el sitio se apoya en servicios de terceros. Cada uno trata los datos según su propia política, y te enlazamos la suya:</p>
+
+      <div class="tbl">
+        <div class="tr"><div class="tr-k">HubSpot</div><div class="tr-v">Guarda los datos de los formularios para que podamos responderte y llevar el seguimiento. <a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Google Workspace</div><div class="tr-v">Una copia de los datos del formulario de la oferta se guarda en una hoja de cálculo de Google Drive. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Google Analytics y Tag Manager</div><div class="tr-v">Miden visitas y uso del sitio de forma agregada. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Meta</div><div class="tr-v">El píxel de Meta mide las visitas y los formularios enviados para atribuir los resultados de nuestros anuncios en Facebook e Instagram. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">YouTube</div><div class="tr-v">Alojamos los vídeos ahí. <b>No se carga nada de YouTube hasta que pulsas el botón de reproducir</b>; hasta entonces sólo se ve una imagen. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Google Fonts</div><div class="tr-v">Sirve las tipografías. Al cargarlas, tu navegador comunica su dirección IP a Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Google Calendar</div><div class="tr-v">Si usas el enlace para reservar una llamada, la reserva ocurre en Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Su política</a></div></div>
+        <div class="tr"><div class="tr-k">Vercel</div><div class="tr-v">Aloja el sitio y procesa las peticiones al servidor. <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Su política</a></div></div>
+      </div>
+
+      <p>También podemos compartir datos cuando nos lo exija la ley o una autoridad competente.</p>
+
+      <h2>Cookies y almacenamiento en tu navegador</h2>
+      <p>Los servicios de arriba instalan sus propias cookies para medir y atribuir. Además, el sitio guarda unos pocos datos en tu propio navegador, que no viajan a ningún servidor nuestro:</p>
+      <ul>
+        <li><b>Tu idioma</b>, para que al volver la página se abra en el que elegiste.</li>
+        <li><b>Cómo llegaste al sitio</b>, durante esa visita, para poder adjuntarlo al formulario si lo envías.</li>
+        <li><b>Un identificador del envío</b> y <b>en qué punto del recorrido estás</b>, para enseñarte la página de gracias que corresponde.</li>
+      </ul>
+      <p>Puedes borrar y bloquear las cookies desde la configuración de tu navegador. Si las bloqueas, el sitio sigue funcionando: sólo dejaremos de medir.</p>
+
+      <h2>Publicidad</h2>
+      <p>Hacemos publicidad en Facebook e Instagram. El píxel de Meta nos permite saber qué anuncios generan conversaciones y crear públicos de personas con intereses parecidos a quienes ya nos escriben. <b>No subimos tu nombre, tu correo ni tu teléfono a Meta para segmentar anuncios.</b></p>
+      <p>Puedes controlar la publicidad que te muestra Meta en <a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener">tus preferencias de anuncios</a>, y desactivar la medición de Google Analytics con <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">su complemento de inhabilitación</a>.</p>
+
+      <h2>Cuánto tiempo los conservamos</h2>
+      <ul>
+        <li><b>Si acabamos trabajando juntos:</b> mientras dure la relación y, después, el tiempo que exijan las obligaciones fiscales y contables.</li>
+        <li><b>Si no:</b> conservamos tus datos de contacto hasta <b>veinticuatro meses</b> desde el último contacto, por si retomas la conversación. Pasado ese plazo los eliminamos.</li>
+        <li><b>Datos de medición:</b> según los plazos de cada herramienta, en forma agregada.</li>
+      </ul>
+      <p>Si quieres que los borremos antes, basta con pedirlo.</p>
+
+      <h2>Tus derechos</h2>
+      <p>Puedes pedirnos en cualquier momento que te digamos qué datos tuyos tenemos, que los corrijamos, que te los enviemos, o que los eliminemos. También puedes pedir que dejemos de escribirte.</p>
+      <p>Escríbenos a <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> indicando qué quieres. Respondemos en un plazo máximo de treinta días. No te cobraremos por ello ni te trataremos distinto por haberlo pedido.</p>
+
+      <h2>Menores</h2>
+      <p>El sitio se dirige a empresas y no está pensado para menores de dieciocho años. No recogemos datos de menores a sabiendas. Si crees que lo hemos hecho, escríbenos y los eliminaremos.</p>
+
+      <h2>Seguridad</h2>
+      <p>El sitio se sirve siempre cifrado y los datos de los formularios viajan cifrados hasta los servicios descritos arriba. Ningún sistema es infalible, pero tratamos tus datos con el cuidado que esperarías.</p>
+
+      <h2>Cambios en este aviso</h2>
+      <p>Si lo cambiamos, actualizaremos la fecha del encabezado. Si el cambio es importante, lo avisaremos de forma visible en el sitio.</p>
+
+      <h2>Contacto</h2>
+      <p>CE Global Solutions LLC · Miami, Florida, Estados Unidos<br>
+      <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a></p>
+
+      <div class="note"><b>Nota.</b> Este aviso está redactado en español e inglés. Las dos versiones dicen lo mismo; si alguna vez hubiera una diferencia entre ellas, prevalece la versión en inglés, por ser la lengua de la jurisdicción de la empresa.</div>
+
+    </div>
+  </main>
+</div>
+
+<!-- ═══ ENGLISH ═══════════════════════════════════════════════════════════ -->
+<div id="en" lang="en" hidden>
+  <header class="head">
+    <div class="container doc-inner">
+      <h1>Privacy <em>policy</em></h1>
+      <p class="dates"><b>Last updated:</b> November 28, 2026 · <b>Effective:</b> November 28, 2026</p>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="container doc-inner">
+
+      <h2>Who is responsible for your data</h2>
+      <p>This site, <b>lummacreative.com</b>, is operated by <b>CE Global Solutions LLC</b>, a limited liability company formed in the State of Florida, United States. <b>Lumma</b> and <b>Lumma Films</b> are trade names of that company.</p>
+      <p>In this document, "we" means CE Global Solutions LLC.</p>
+      <ul>
+        <li>Email: <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a></li>
+        <li>Location: Miami, Florida, United States</li>
+      </ul>
+
+      <h2>What we collect</h2>
+
+      <h3>What you give us</h3>
+      <p>When you fill in one of the forms on this site, you give us, depending on the form:</p>
+      <ul>
+        <li>Your <b>name</b> and your <b>company or brand name</b>.</li>
+        <li>Your <b>email address</b> and <b>phone number</b>.</li>
+        <li>The <b>budget or monthly spend</b> you have in mind, picked from a set of ranges.</li>
+        <li>The <b>kind of work</b> you are interested in and a <b>description of your project</b>, where the form asks for them.</li>
+        <li>On the offer page, confirmation that this would be your <b>first time</b> working with us.</li>
+      </ul>
+      <p>Those are the only fields. We never ask for identity documents, bank details or payment information through this site.</p>
+
+      <h3>What is collected automatically as you browse</h3>
+      <ul>
+        <li><b>Technical and browsing data:</b> IP address, browser and device type, language, which pages you visit and how long you spend on them.</li>
+        <li><b>How you got here:</b> the campaign parameters in the address (UTMs) or, if there are none, the site you came from. This tells us whether you arrived through an ad, a search or a referral.</li>
+        <li><b>What you do on the page:</b> clicks on action buttons, whether you start filling in a form, whether you send it, and whether you play a video.</li>
+      </ul>
+
+      <h2>What we use it for</h2>
+      <ul>
+        <li><b>Getting back to you.</b> To contact you and set up the video call you asked for.</li>
+        <li><b>Preparing that call.</b> The budget range and project description let us show up with something thought through, and tell you honestly whether we can help.</li>
+        <li><b>Understanding what works.</b> Knowing which pages get read, and where people drop out of a form, so we can fix it.</li>
+        <li><b>Measuring and steering our advertising.</b> Knowing which ads lead to real conversations, and reaching people with similar interests.</li>
+      </ul>
+      <p>We do not sell your data. We do not hand it to third parties so they can sell you their own products.</p>
+
+      <h2>Who we share it with</h2>
+      <p>The site relies on third-party services to work. Each one handles data under its own policy, linked below:</p>
+
+      <div class="tbl">
+        <div class="tr"><div class="tr-k">HubSpot</div><div class="tr-v">Stores form submissions so we can reply and keep track of the conversation. <a href="https://legal.hubspot.com/privacy-policy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Google Workspace</div><div class="tr-v">A copy of the offer form's data is saved to a Google Drive spreadsheet. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Google Analytics and Tag Manager</div><div class="tr-v">Measure visits and site usage in aggregate. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Meta</div><div class="tr-v">The Meta pixel records visits and form submissions so we can attribute the results of our Facebook and Instagram ads. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">YouTube</div><div class="tr-v">Hosts our videos. <b>Nothing loads from YouTube until you press play</b>; until then you only see a still image. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Google Fonts</div><div class="tr-v">Serves the typefaces. Loading them means your browser shares its IP address with Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Google Calendar</div><div class="tr-v">If you use the booking link, the booking itself happens at Google. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Their policy</a></div></div>
+        <div class="tr"><div class="tr-k">Vercel</div><div class="tr-v">Hosts the site and handles server requests. <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Their policy</a></div></div>
+      </div>
+
+      <p>We may also share data where the law or a competent authority requires it.</p>
+
+      <h2>Cookies and browser storage</h2>
+      <p>The services above set their own cookies to measure and attribute. On top of that, the site keeps a few things in your own browser that never reach a server of ours:</p>
+      <ul>
+        <li><b>Your language</b>, so the site opens in the one you picked when you come back.</li>
+        <li><b>How you reached the site</b>, for the length of that visit, so it can be attached to a form if you send one.</li>
+        <li><b>An identifier for your submission</b> and <b>where you are in the process</b>, so we can show you the right thank-you page.</li>
+      </ul>
+      <p>You can clear and block cookies in your browser settings. If you block them the site still works: we just stop measuring.</p>
+
+      <h2>Advertising</h2>
+      <p>We advertise on Facebook and Instagram. The Meta pixel lets us see which ads lead to conversations, and build audiences of people with interests similar to those who already write to us. <b>We do not upload your name, email or phone number to Meta for ad targeting.</b></p>
+      <p>You can control the ads Meta shows you in <a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener">your ad preferences</a>, and opt out of Google Analytics with <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">their browser add-on</a>.</p>
+
+      <h2>How long we keep it</h2>
+      <ul>
+        <li><b>If we end up working together:</b> for as long as the relationship lasts and, afterwards, for as long as tax and accounting obligations require.</li>
+        <li><b>If we don't:</b> we keep your contact details for up to <b>twenty-four months</b> from our last contact, in case you pick the conversation back up. After that we delete them.</li>
+        <li><b>Measurement data:</b> for the retention period of each tool, in aggregate form.</li>
+      </ul>
+      <p>If you want it deleted sooner, just ask.</p>
+
+      <h2>Your rights</h2>
+      <p>At any time you can ask us what data of yours we hold, ask us to correct it, ask us to send it to you, or ask us to delete it. You can also ask us to stop contacting you.</p>
+      <p>Write to <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> saying what you want. We reply within thirty days at the latest. There is no charge, and we will not treat you any differently for asking.</p>
+
+      <h2>Children</h2>
+      <p>This site is aimed at businesses and is not intended for anyone under eighteen. We do not knowingly collect data from minors. If you believe we have, write to us and we will delete it.</p>
+
+      <h2>Security</h2>
+      <p>The site is always served over an encrypted connection, and form data travels encrypted to the services described above. No system is infallible, but we handle your data with the care you would expect.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we change it, we will update the date at the top. If the change is significant, we will say so visibly on the site.</p>
+
+      <h2>Contact</h2>
+      <p>CE Global Solutions LLC · Miami, Florida, United States<br>
+      <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a></p>
+
+      <div class="note"><b>Note.</b> This policy is published in Spanish and English. Both versions say the same thing; should they ever differ, the English version prevails, as the language of the company's jurisdiction.</div>
+
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <a class="logo" href="index.html" aria-label="Lumma">
+      <svg width="46" height="22" viewBox="0 0 60 24" aria-hidden="true"><circle cx="11" cy="12" r="11" fill="#CCFF00"/><circle cx="23" cy="12" r="11" fill="#E6007E"/><circle cx="17" cy="12" r="3.2" fill="#080808"/></svg>
+      <b>LUMMA</b>
+    </a>
+    <nav class="footer-nav">
+      <a href="index.html" data-t="Estudio|Studio">Estudio</a>
+      <a href="films.html">Lumma Films</a>
+      <a href="conversacion.html" data-t="Conversación|Conversation">Conversación</a>
+      <a href="privacidad.html" data-t="Privacidad|Privacy">Privacidad</a>
+    </nav>
+    <p class="meta">CE Global Solutions LLC · Miami, FL · <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> · © 2026</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ES=document.getElementById('es'), EN=document.getElementById('en');
+  var btn=document.getElementById('lang-btn');
+  var TITLES={es:'Aviso de privacidad · Lumma',en:'Privacy policy · Lumma'};
+  var CTA={es:'Conversación',en:'Conversation'};
+
+  function apply(lang){
+    window.__lang=lang;
+    document.documentElement.lang=lang;
+    document.title=TITLES[lang];
+    ES.hidden = lang!=='es';
+    EN.hidden = lang!=='en';
+    if(btn) btn.textContent = lang==='es' ? 'EN' : 'ES';
+    var cta=document.querySelector('.nav-cta'); if(cta) cta.textContent=CTA[lang];
+    // El pie es común a los dos textos, así que lleva sus dos versiones
+    // en un atributo en vez de duplicarse.
+    document.querySelectorAll('[data-t]').forEach(function(el){
+      var p=el.getAttribute('data-t').split('|');
+      el.textContent = lang==='es' ? p[0] : p[1];
+    });
+    try{localStorage.setItem('lumma_lang',lang)}catch(e){}
+  }
+
+  if(btn) btn.addEventListener('click',function(){apply(window.__lang==='es'?'en':'es')});
+
+  // Misma regla que el resto del sitio: manda lo que la persona eligió antes
+  // y, si no hay nada guardado, el idioma del navegador.
+  var lang;
+  try{lang=localStorage.getItem('lumma_lang')}catch(e){}
+  if(lang!=='es'&&lang!=='en') lang=((navigator.language||'es').toLowerCase().indexOf('es')===0)?'es':'en';
+  apply(lang);
+})();
+</script>
+</body>
+</html>
