@@ -12,6 +12,30 @@ Registro de versiones estables del sitio, para poder volver atrás si hace falta
 > por hash; no se borró nada del historial. Para volver a la versión híbrida:
 > `git read-tree --reset -u eb0d28c && git commit`.
 
+## ⚠ Medición · qué hay puesto y qué no debe duplicarse
+
+En las cinco páginas conviven tres cosas, y conviene no confundirlas:
+
+| Qué | Identificador | Cómo está puesto |
+|---|---|---|
+| Google Tag Manager | `GTM-K3XW6G57` | Contenedor en el `<head>` y `<noscript>` tras `<body>` |
+| GA4 | `G-NF9MCX9QXM` | `gtag.js` **a mano**, no desde el contenedor |
+| Meta Pixel | `1023247670057801` | `fbq` **a mano**, no desde el contenedor |
+
+**GA4 y el píxel NO deben volver a configurarse dentro del contenedor.** Ya
+están cargados directamente en el código. Si se añaden también como etiquetas
+en Tag Manager, cada visita se contaría dos veces en GA4 y cada `Lead` de
+`/oferta` dos veces en Meta. Lo segundo es lo grave: inflaría las
+conversiones y el algoritmo de la campaña optimizaría sobre datos falsos.
+
+El contenedor se instaló para poder añadir etiquetas **nuevas** sin tocar el
+código. Si algún día se quiere gobernar GA4 o el píxel desde él, hay que
+quitarlos antes del `<head>` de las cinco páginas, en el mismo despliegue.
+
+Los eventos propios (`cta_click`, `form_start`, `form_submit`,
+`booking_click`) los emite `assets/analytics.js` con `gtag` directo, así que
+tampoco dependen del contenedor.
+
 ## v10 · `/oferta` · landing de campaña, tres nuevos clientes en Miami
 
 - **Commits:** de `d660268` a `2c03c7f`
