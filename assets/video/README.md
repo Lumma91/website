@@ -1,3 +1,11 @@
+# Video · home
+
+Loops for the home page (`/` and `/en`):
+
+- `lumma-teaser-sin-copy.mp4` — textless 16:9 studio loop. Hero background, autoplay, muted.
+- `lumma-teaser-es.mp4` — Spanish reel with burned-in text. Opens from “Ver el reel”.
+- `lumma-teaser-en.mp4` — English reel with burned-in text. Opens from “Watch the reel”.
+
 # Video · Lumma Films
 
 Colocar aquí los archivos de video de la página /films:
