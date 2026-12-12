@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.className+=' js'</script>
+<title>Thank you · LUMMA</title>
+<meta name="description" content="We have what you sent. The next step is to book the forty minutes.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.lummacreative.com/en/gracias">
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K3XW6G57');</script>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1023247670057801');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1023247670057801&ev=PageView&noscript=1" alt=""></noscript>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NF9MCX9QXM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NF9MCX9QXM');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/assets/home.css">
+<style>
+  .thanks { min-height: 100svh; display: grid; place-items: center; padding: 120px var(--pad) 64px; }
+  .thanks-card { max-width: 640px; }
+  .thanks h1 { margin: 12px 0 18px; }
+  .thanks ol { margin: 16px 0 0 1.1em; color: var(--bone-dim); display: grid; gap: 10px; }
+  .thanks .btn { margin-top: 28px; }
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3XW6G57" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+<header class="nav" id="nav">
+  <a class="logo" href="/en" aria-label="LUMMA">
+    <svg width="46" height="22" viewBox="0 0 60 24" aria-hidden="true"><circle cx="11" cy="12" r="11" fill="#CCFF00"/><circle cx="23" cy="12" r="11" fill="#E6007E"/><circle cx="17" cy="12" r="3.2" fill="#111111"/></svg>
+    <b>LUMMA</b>
+  </a>
+</header>
+<main class="thanks">
+  <div class="thanks-card">
+    <p class="kicker">Received</p>
+    <h1>Thank you. <em>We got it.</em></h1>
+    <div data-track="agenda" hidden>
+      <p class="lede">We’re already reading what you sent. What’s left is a date: pick the slot that suits you and we’ll talk for forty minutes.</p>
+      <p><a class="btn btn-lime" href="https://calendar.app.google/SwFGAYMnVEpbNABv8" target="_blank" rel="noopener">Book the 40 minutes →</a></p>
+      <p class="lede" style="margin-top:14px">This opens Sonia’s calendar. You pick the time.</p>
+      <h2 style="font-size:22px;margin-top:28px">What happens next</h2>
+      <ol>
+        <li><strong>You book the conversation.</strong> Forty minutes over video, in Spanish or English.</li>
+        <li><strong>We arrive with context.</strong> We go through your form, your site and your social first, so we don’t spend the call on the basics.</li>
+        <li><strong>You leave with one priority.</strong> If we fit, the proposal follows with scope, timing and investment.</li>
+      </ol>
+    </div>
+    <div data-track="revision" hidden>
+      <p class="lede">We’re already reading what you sent. We’ll write back within 24 hours.</p>
+      <h2 style="font-size:22px;margin-top:28px">What happens next</h2>
+      <ol>
+        <li><strong>We go through it properly.</strong> We look at your project, your site and your social before we answer anything.</li>
+        <li><strong>We tell you what we’d do.</strong> If something fits what you indicated, we propose it and book a time.</li>
+        <li><strong>And if it doesn’t fit today, we say so.</strong> With a recommendation on where to start, even if it isn’t with us.</li>
+      </ol>
+    </div>
+    <p style="margin-top:32px"><a class="btn btn-line" href="/en">Back to the studio</a></p>
+  </div>
+</main>
+<script>
+(function () {
+  var paso = null, budget = null;
+  try { paso = sessionStorage.getItem("lumma_siguiente"); } catch (e) {}
+  try { budget = sessionStorage.getItem("lumma_presupuesto"); } catch (e) {}
+  var revision = paso ? (paso === "revision") : (budget === "Menos de USD 2,500");
+  document.querySelector("[data-track='agenda']").hidden = revision;
+  document.querySelector("[data-track='revision']").hidden = !revision;
+  try {
+    sessionStorage.removeItem("lumma_presupuesto");
+    sessionStorage.removeItem("lumma_siguiente");
+  } catch (e) {}
+})();
+</script>
+<script>
+(function () {
+  var eventId = null;
+  try { eventId = sessionStorage.getItem("lumma_lead_event_id"); } catch (e) {}
+  if (!eventId) eventId = "lead_gracias_" + Date.now() + "_" + Math.random().toString(36).slice(2, 11);
+  if (typeof fbq !== "undefined") {
+    try {
+      fbq("track", "Lead", {
+        content_name: "Conversación de proyecto - Gracias",
+        value: 0,
+        currency: "USD"
+      }, { eventID: eventId });
+    } catch (e) {}
+  }
+  try { sessionStorage.removeItem("lumma_lead_event_id"); } catch (e) {}
+})();
+</script>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>
