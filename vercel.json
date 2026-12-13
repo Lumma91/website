@@ -11,6 +11,26 @@
       "source": "/analisis.html",
       "destination": "/conversacion",
       "permanent": true
+    },
+    {
+      "source": "/oferta",
+      "destination": "/conversacion",
+      "permanent": true
+    },
+    {
+      "source": "/oferta.html",
+      "destination": "/conversacion",
+      "permanent": true
+    },
+    {
+      "source": "/en/privacidad",
+      "destination": "/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/en/privacidad.html",
+      "destination": "/privacidad",
+      "permanent": true
     }
   ]
 }

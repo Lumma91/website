@@ -4,4 +4,39 @@ Allow: /
 # /gracias queda rastreable a propósito: lleva su propio noindex en el HTML y
 # bloquearla aquí impediría que los buscadores lleguen a leer esa etiqueta.
 
+# Search and answer-engine crawlers are welcome. The wildcard above already
+# allows them; the groups below say so by name.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# https://www.lummacreative.com/llms.txt
+# https://www.lummacreative.com/llms-full.txt
+
 Sitemap: https://www.lummacreative.com/sitemap.xml
