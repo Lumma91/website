@@ -156,17 +156,39 @@ fbq('track', 'PageView');
 
 <main id="contenido">
   <section class="hero" aria-label="Home">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
-      <source src="/assets/video/lumma-teaser-sin-copy.mp4" type="video/mp4">
-    </video>
-    <div class="hero-shade" aria-hidden="true"></div>
     <div class="hero-inner">
       <p class="kicker rv">Creative studio · Miami</p>
       <h1 class="rv">Before we film, we decide what you’ll be <em>remembered for.</em></h1>
       <p class="lede rv">LUMMA is a creative studio in Miami. We define your brand’s strategy and creative direction, then bring it to the screen: content, film and advertising with one purpose.</p>
       <div class="hero-actions rv">
         <a class="btn btn-lime" href="/en/conversacion.html">Tell us about your project</a>
-        <button class="btn btn-line" id="open-reel" type="button" aria-haspopup="dialog" aria-controls="reel"><span class="play" aria-hidden="true"></span>Watch the reel</button>
+      </div>
+    </div>
+    <div class="studio-card rv">
+      <img src="/assets/img/home/09_casadebut_set_softbox.jpg" width="1800" height="2400" alt="LUMMA studio set, with a softbox and the crew setting the shot" fetchpriority="high" decoding="async">
+      <a class="stamp" href="/en/conversacion.html" aria-label="40-minute conversation">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="stamp-en" d="M50,50 m-31,0 a31,31 0 1,1 62,0 a31,31 0 1,1 -62,0"/></defs>
+          <circle cx="50" cy="50" r="49" fill="#CCFF00"/>
+          <text style="font-size:8px;font-weight:800;fill:#111111;font-family:'Plus Jakarta Sans',sans-serif">
+            <textPath href="#stamp-en" textLength="186" lengthAdjust="spacing">CONVERSATION · 40 MIN ·</textPath>
+          </text>
+        </svg>
+        <span class="core">↗</span>
+      </a>
+    </div>
+  </section>
+  <div class="marquee" aria-hidden="true">
+    <div class="mq-track">
+      <span class="mq-item">Creative Direction ✦ Films ✦ Strategy ✦ Campaigns ✦ Creative Studio ✦</span>
+      <span class="mq-item">Creative Direction ✦ Films ✦ Strategy ✦ Campaigns ✦ Creative Studio ✦</span>
+    </div>
+  </div>
+  <section class="reel-block" aria-label="LUMMA reel">
+    <div class="wrap">
+      <p class="kicker">The reel</p>
+      <div class="reel-frame">
+        <video controls playsinline preload="metadata" src="/assets/video/lumma-teaser-en.mp4"></video>
       </div>
     </div>
   </section>
@@ -243,8 +265,8 @@ fbq('track', 'PageView');
           </div>
         </a>
         <a class="svc rv" href="/en/films.html">
-          <div class="svc-frame svc-frame-film">
-            <img src="/assets/img/home/20_casadebut_model_backdrop_photoshoot.jpg" width="1800" height="2400" alt="Studio session on a black sweep: model, photographer and lighting" loading="lazy" decoding="async">
+          <div class="svc-frame">
+            <img src="/assets/img/home/04_flagler73_bts_garage.jpg" width="1800" height="2400" alt="A shoot inside the Flagler 73 shop, beside a truck on the lift" loading="lazy" decoding="async">
           </div>
           <div class="svc-copy">
             <p class="svc-ix">02</p>
@@ -379,17 +401,16 @@ fbq('track', 'PageView');
     </div>
   </section>
 
-  <section class="band" id="cierre">
-    <div class="wrap close-grid">
-      <div>
-        <p class="kicker rv">The conversation</p>
-        <h2 class="rv">Tell us what you want your brand to be <em>remembered for.</em></h2>
-        <p class="lede rv">A 40-minute video call. You leave with a clear priority, not an automated quote.</p>
-        <a class="btn btn-lime rv" href="/en/conversacion.html">Tell us about your project</a>
-      </div>
-      <figure class="close-photo rv">
-        <img src="/assets/img/home/02_amber_painter_redlight_close.jpg" width="1800" height="2400" alt="Red-light portrait from the Amber shoot, bottle in hand" loading="lazy" decoding="async">
-      </figure>
+  <section class="close-center" id="cierre">
+    <svg class="mark" width="72" height="34" viewBox="0 0 60 24" aria-hidden="true"><circle cx="11" cy="12" r="11" fill="#CCFF00"/><circle cx="23" cy="12" r="11" fill="#E6007E"/><circle cx="17" cy="12" r="3.2" fill="#111111"/></svg>
+    <h2>Tell us what you want your brand to be <em>remembered for.</em></h2>
+    <p class="lede">A 40-minute video call. You leave with a clear priority, not an automated quote.</p>
+    <a class="btn btn-lime" href="/en/conversacion.html">Tell us about your project →</a>
+    <p class="close-meta">Forty minutes · video call</p>
+    <div class="close-pills">
+      <a class="pill" href="https://www.instagram.com/lummastudio_" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="pill" href="https://www.linkedin.com/company/lumma-creative-studio/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="pill pill-wa" href="https://wa.me/17864295504" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </section>
 </main>
@@ -411,16 +432,6 @@ fbq('track', 'PageView');
   </nav>
   <p class="meta">Miami, FL · <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> · © 2026 LUMMA</p>
 </footer>
-
-<dialog class="reel" id="reel" aria-label="LUMMA reel">
-  <form method="dialog" class="reel-bar">
-    <p>LUMMA</p>
-    <button class="reel-x" type="submit">Close</button>
-  </form>
-  <video id="reel-video" controls playsinline preload="none" poster="/assets/img/home/hero-poster.jpg">
-    <source src="/assets/video/lumma-teaser-en.mp4" type="video/mp4">
-  </video>
-</dialog>
 
 <script src="/assets/home.js" defer></script>
 <script src="/assets/analytics.js" defer></script>

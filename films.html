@@ -77,42 +77,29 @@ fbq('track', 'PageView');
   <a class="menu-cta" href="/conversacion.html">Cuéntanos tu proyecto</a>
 </div>
 <main id="contenido">
-  <section class="hero films-hero" aria-label="LUMMA Films">
-    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
-      <source src="/assets/video/lumma-teaser-sin-copy.mp4" type="video/mp4">
-    </video>
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div class="hero-inner">
+  <section class="film-top" aria-label="LUMMA Films">
+    <div class="wrap">
       <p class="kicker">LUMMA Films · Miami</p>
       <h1>Lo que ves en pantalla es la última <em>decisión.</em></h1>
-      <p class="lede">LUMMA Films es donde la dirección creativa del estudio se vuelve imagen en movimiento: brand films, eventos y testimoniales con concepto y guion antes de la primera toma.</p>
-      <div class="hero-actions">
-        <a class="btn btn-lime" href="/conversacion.html">Cuéntanos tu proyecto</a>
-        <button class="btn btn-line" type="button" data-player="video" data-src="/assets/video/lumma-teaser-es.mp4" data-title="LUMMA · Reel del estudio"><span class="play" aria-hidden="true"></span>Ver el reel</button>
+      <p class="lede">Brand films, eventos y testimoniales con concepto y guion antes de la primera toma.</p>
+    </div>
+  </section>
+  <section class="reel-block" aria-label="Reel de LUMMA">
+    <div class="wrap">
+      <p class="kicker">Reel del estudio</p>
+      <h2>El estudio, en 48 segundos.</h2>
+      <div class="reel-frame">
+        <video controls playsinline preload="metadata" src="/assets/video/lumma-teaser-es.mp4"></video>
       </div>
     </div>
   </section>
-
   <section class="band selection" id="seleccion">
     <div class="wrap">
-      <p class="kicker">Selección</p>
-      <div class="split">
-        <h2>Piezas que responden a una <em>pregunta.</em></h2>
-        <p class="lede">Cada film de LUMMA parte de lo mismo: qué necesita decir la marca, a quién y para qué. Esto es lo que salió de ahí.</p>
-      </div>
-      <div class="piece-grid">
-        <button class="piece piece-reel" type="button" data-player="video" data-src="/assets/video/lumma-teaser-es.mp4" data-title="LUMMA · Reel del estudio">
-          <p class="piece-kicker">01 · Reel</p>
-          <h3>LUMMA · Reel del estudio</h3>
-          <p>El estudio en 48 segundos: el lenguaje visual con el que LUMMA dirige cada marca.</p>
-          <span class="more" style="color:var(--lime);margin-top:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Ver el reel</span>
-        </button>
-        <button class="piece piece-milos" type="button" data-player="youtube" data-src="iQDVWPCx9Vk" data-title="Milos Pro · Testimonial de Osmel">
-          <p class="piece-kicker">02 · Testimonial</p>
-          <h3>Milos Pro</h3>
-          <p>Testimonial dirigido de Osmel, fundador de Milos Pro Services Welding, en el sur de Florida.</p>
-          <span class="more" style="color:var(--lime);margin-top:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px">Ver el testimonio</span>
-        </button>
+      <p class="kicker">Milos Pro</p>
+      <h2>Testimonial de <em>Osmel.</em></h2>
+      <p class="lede">Milos Pro Services Welding · sur de Florida. Un taller con años de oficio y de recomendaciones, y una marca que todavía no se veía.</p>
+      <div class="reel-frame" style="margin-top:22px">
+        <iframe src="https://www.youtube-nocookie.com/embed/iQDVWPCx9Vk?rel=0" title="Milos Pro · Testimonial de Osmel" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
       </div>
       <!-- La dirección del testimonial queda fuera hasta que Sonia la escriba. No se inventa. -->
       <ul class="case-lines">
@@ -145,7 +132,6 @@ fbq('track', 'PageView');
         <figure><img src="/assets/img/home/01_amber_painter_redlight_bts.jpg" width="1800" height="2400" alt="Rodaje bajo luz roja, con la cámara en primer plano" loading="lazy" decoding="async"></figure>
         <figure><img src="/assets/img/home/04_flagler73_bts_garage.jpg" width="1800" height="2400" alt="Rodaje en un taller, junto a un vehículo en el elevador" loading="lazy" decoding="async"></figure>
         <figure><img src="/assets/img/home/03_casadebut_backstage_set.jpg" width="1350" height="2400" alt="Backstage de un set, con luces y el equipo preparando la jornada" loading="lazy" decoding="async"></figure>
-        <figure><img src="/assets/img/home/20_casadebut_model_backdrop_photoshoot.jpg" width="1800" height="2400" alt="Sesión en ciclorama negro, con modelo y luz de estudio" loading="lazy" decoding="async"></figure>
       </div>
       <p class="wrap" style="margin-top:12px;color:var(--quiet);font-size:13px">Fotografías de rodajes y sesiones de LUMMA.</p>
     </div>
@@ -190,12 +176,16 @@ fbq('track', 'PageView');
     </div>
   </section>
 
-  <section class="band" id="cierre">
-    <div class="wrap">
-      <p class="kicker">La conversación</p>
-      <h2>Cuéntanos qué merece <em>verse.</em></h2>
-      <p class="lede" style="margin:18px 0 28px">Una conversación de 40 minutos por videollamada. De ahí sale una prioridad concreta y, si hay encaje, una propuesta con todo desglosado.</p>
-      <a class="btn btn-lime" href="/conversacion.html">Cuéntanos tu proyecto</a>
+  <section class="close-center" id="cierre">
+    <svg class="mark" width="72" height="34" viewBox="0 0 60 24" aria-hidden="true"><circle cx="11" cy="12" r="11" fill="#CCFF00"/><circle cx="23" cy="12" r="11" fill="#E6007E"/><circle cx="17" cy="12" r="3.2" fill="#111111"/></svg>
+    <h2>Cuéntanos qué merece <em>verse.</em></h2>
+    <p class="lede">Una conversación de 40 minutos por videollamada. De ahí sale una prioridad concreta y, si hay encaje, una propuesta con todo desglosado.</p>
+    <a class="btn btn-lime" href="/conversacion.html">Cuéntanos tu proyecto →</a>
+    <p class="close-meta">Cuarenta minutos · por videollamada</p>
+    <div class="close-pills">
+      <a class="pill" href="https://www.instagram.com/lummastudio_" target="_blank" rel="noopener">Instagram ↗</a>
+      <a class="pill" href="https://www.linkedin.com/company/lumma-creative-studio/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="pill pill-wa" href="https://wa.me/17864295504" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </section>
 </main>
@@ -217,15 +207,7 @@ fbq('track', 'PageView');
   </nav>
   <p class="meta">Miami, FL · <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> · © 2026 LUMMA</p>
 </footer>
-<dialog class="player" id="player" aria-label="Reproductor">
-  <form method="dialog" class="player-bar">
-    <p id="player-label">LUMMA</p>
-    <button class="reel-x" type="submit">Cerrar</button>
-  </form>
-  <div class="player-slot" id="player-slot"></div>
-</dialog>
 <script src="/assets/home.js" defer></script>
-<script src="/assets/films.js" defer></script>
 <script src="/assets/analytics.js" defer></script>
 </body>
 </html>
