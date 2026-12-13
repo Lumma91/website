@@ -3,8 +3,8 @@
    Único sitio con el portal y el formulario de esta landing.
    /conversacion sigue en assets/contact-form.js. No copies esos IDs aquí.
 
-   portalId ya es el de esa cuenta. formGuid sigue en blanco hasta que
-   exista el formulario: mientras no sea un GUID, esta página no envía.
+   portalId y formGuid son los de esa cuenta. El formulario ya está
+   publicado. Si formGuid dejara de ser un GUID, esta página no envía.
 
    Campos que ese formulario tiene que incluir (contacto, objectTypeId 0-1).
    El nombre interno es el que viaja. En los desplegables, el valor interno
@@ -56,5 +56,5 @@
    email, phone y message, y ese message lleva el resto escrito. */
 window.LUMMA_CONTENIDO_HUBSPOT = {
   portalId: "245799888",
-  formGuid: "PEGAR_FORM_GUID"
+  formGuid: "2cac5110-ec94-4447-bac8-ff7cd2685b0b"
 };
