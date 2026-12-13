@@ -1,0 +1,250 @@
+/* Landing /contenido. Light page, one CTA, no site nav. */
+
+body.page-contenido { background: #f6f4ee; }
+body.page-contenido .lp-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  padding: 12px var(--pad);
+  background: rgba(246, 244, 238, 0.94);
+  border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+body.page-contenido .lp-bar .logo { cursor: default; }
+/* The site hides the wordmark under 420px to fit the full nav.
+   This bar has room, so the name stays. */
+body.page-contenido .logo b { display: inline; }
+body.page-contenido .lp-bar .btn {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
+  min-height: 44px;
+  padding: 10px 16px;
+}
+body.page-contenido .lp-hero {
+  padding: clamp(28px, 5vw, 64px) 0 clamp(12px, 3vw, 28px);
+}
+body.page-contenido .lp-hero h1 {
+  margin: 12px 0 14px;
+  max-width: 14em;
+  font-size: clamp(36px, 7vw, 68px);
+}
+body.page-contenido .lp-hero .lede { margin-bottom: 22px; }
+body.page-contenido .lp-hero .btn { min-height: 52px; }
+
+body.page-contenido .lp-reel { padding: clamp(28px, 5vw, 48px) 0 clamp(8px, 2vw, 20px); }
+body.page-contenido .lp-reel h2 { margin: 10px 0 16px; }
+body.page-contenido .lp-stage { max-width: 960px; }
+body.page-contenido .lp-poster {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #111111;
+  color: #f6f4ee;
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+body.page-contenido .lp-poster img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+body.page-contenido .lp-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #111111;
+  color: #f6f4ee;
+  font-weight: 800;
+  font-size: 15px;
+}
+body.page-contenido .lp-stage video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 0;
+  border-radius: 18px;
+}
+
+body.page-contenido .lp-block { padding: clamp(48px, 8vw, 96px) 0; }
+body.page-contenido .lp-sand { background: #ece8df; }
+body.page-contenido h2 { margin-top: 10px; font-size: clamp(32px, 5vw, 52px); }
+body.page-contenido .lp-include {
+  list-style: none;
+  margin: 8px 0 28px;
+}
+body.page-contenido .lp-include li {
+  display: grid;
+  gap: 4px 28px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(17, 17, 17, 0.1);
+}
+body.page-contenido .lp-include li:last-child { border-bottom: 1px solid rgba(17, 17, 17, 0.1); }
+body.page-contenido .lp-include strong { font-size: 16px; letter-spacing: -0.02em; }
+body.page-contenido .lp-include span { color: #3c3a36; }
+
+body.page-contenido .lp-steps {
+  list-style: none;
+  margin-top: 8px;
+}
+body.page-contenido .lp-steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 14px 18px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(17, 17, 17, 0.1);
+}
+body.page-contenido .lp-steps li:last-child { border-bottom: 1px solid rgba(17, 17, 17, 0.1); }
+body.page-contenido .lp-steps .num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 28px;
+  line-height: 1;
+  color: #9a0058;
+}
+body.page-contenido .lp-steps h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+body.page-contenido .lp-steps p { color: #3c3a36; margin-top: 4px; }
+
+body.page-contenido .lp-cases {
+  display: grid;
+  gap: 22px;
+  margin-top: 28px;
+}
+body.page-contenido .lp-case h3 {
+  margin-top: 14px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+body.page-contenido .lp-case p { color: #3c3a36; margin-top: 6px; }
+body.page-contenido .lp-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+body.page-contenido .lp-pair img,
+body.page-contenido .lp-case-photo {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #e4dfd4;
+}
+body.page-contenido .lp-sonia {
+  display: grid;
+  gap: 16px;
+  margin: 36px 0 0;
+  padding: 0;
+  align-items: center;
+}
+body.page-contenido .lp-sonia img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+body.page-contenido .lp-sonia p {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(20px, 2.4vw, 26px);
+  line-height: 1.35;
+  color: #111111;
+}
+body.page-contenido .lp-sonia figcaption {
+  display: block;
+  margin-top: 12px;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+body.page-contenido #form { scroll-margin-top: 24px; }
+body.page-contenido .form-card { max-width: 640px; }
+body.page-contenido .lp-form-lede { margin: 0 0 18px; font-size: 16px; }
+body.page-contenido .field select {
+  width: 100%;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #f6f4ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23111' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;
+  border: 0;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.14);
+  border-radius: 12px;
+  color: #111111;
+  font: inherit;
+  font-size: 16px;
+  min-height: 48px;
+  padding: 12px 36px 12px 14px;
+}
+body.page-contenido .field input { font-size: 16px; min-height: 48px; }
+body.page-contenido .field select:focus {
+  outline: none;
+  background-color: #fff;
+  box-shadow: 0 0 0 2px #111111;
+}
+body.page-contenido .lp-opt {
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+body.page-contenido .lp-book .btn { width: 100%; }
+body.page-contenido .lp-book[hidden] { display: none; }
+
+body.page-contenido .lp-faq { padding: clamp(48px, 8vw, 96px) 0; }
+body.page-contenido .lp-faq h2 { margin-bottom: 8px; }
+body.page-contenido .lp-faq-list { margin-top: 18px; }
+body.page-contenido .faq-block summary {
+  min-height: 48px;
+  align-items: center;
+  font-size: 16px;
+  line-height: 1.35;
+}
+body.page-contenido .close-center .btn { margin-top: 8px; }
+body.page-contenido .footer .logo { cursor: default; }
+
+@media (min-width: 800px) {
+  body.page-contenido .lp-include li { grid-template-columns: 200px 1fr; align-items: baseline; }
+  body.page-contenido .lp-cases { grid-template-columns: 1fr 1fr; align-items: start; }
+  body.page-contenido .lp-sonia { grid-template-columns: 180px 1fr; gap: 28px; }
+  body.page-contenido .lp-sonia img { width: 180px; height: 180px; }
+  body.page-contenido .lp-pair img,
+  body.page-contenido .lp-case-photo { height: 340px; }
+}
+
+@media (max-width: 720px) {
+  body.page-contenido .lp-bar { flex-direction: column; align-items: stretch; }
+  body.page-contenido .lp-bar .logo { align-self: flex-start; }
+  body.page-contenido .lp-hero .btn,
+  body.page-contenido .lp-block > .wrap > .btn,
+  body.page-contenido .close-center .btn,
+  body.page-contenido .lp-book .btn { width: 100%; }
+  body.page-contenido #form { scroll-margin-top: 12px; }
+  body.page-contenido .lp-pair img { height: 200px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-contenido .lp-bar { backdrop-filter: none; }
+}
