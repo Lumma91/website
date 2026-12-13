@@ -211,7 +211,29 @@ body.page-light .field textarea:focus {
   background: #fff;
   box-shadow: 0 0 0 2px #111111;
 }
-body.page-light .choice { border-bottom-color: rgba(17, 17, 17, 0.08); }
+.form-card fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 16px;
+  min-width: 0;
+}
+.form-card legend {
+  display: block;
+  float: left;
+  width: 100%;
+  padding: 0;
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #111111;
+}
+.form-card fieldset::after {
+  content: "";
+  display: block;
+  clear: both;
+}
 .steps-mini { list-style: none; margin: 28px 0; display: grid; gap: 16px; }
 .steps-mini li { display: grid; grid-template-columns: auto 1fr; gap: 12px; }
 .steps-mini .num { font-size: 22px; margin: 0; }
@@ -259,17 +281,41 @@ body.page-light .choice { border-bottom-color: rgba(17, 17, 17, 0.08); }
 }
 .field textarea { min-height: 110px; resize: vertical; }
 .field-note { font-size: 13px; color: #5c5852; margin: -2px 0 8px; }
-.choices { display: grid; gap: 8px; }
-.choice {
+.choices { display: grid; gap: 8px; clear: both; }
+.form-card .choice {
+  position: relative;
   display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  font-size: 14.5px;
+  align-items: center;
+  min-height: 48px;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(17, 17, 17, 0.08);
+  border-radius: 14px;
+  background: #f6f4ee;
+  color: #111111;
+  font-size: 14px;
+  font-weight: 600;
   line-height: 1.35;
-  padding: 8px 0;
-  border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+  letter-spacing: 0;
+  text-transform: none;
+  cursor: pointer;
 }
-.choice input { margin-top: 0; width: 18px; height: 18px; flex: 0 0 18px; accent-color: #111; }
+.form-card .choice input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+.form-card .choice:has(input:focus-visible) {
+  box-shadow: 0 0 0 2px #111111;
+}
+.form-card .choice:has(input:checked) {
+  background: #111111;
+  color: #f6f4ee;
+  border-color: #111111;
+}
 .form-card .submit-btn { width: 100%; margin-top: 8px; }
 .form-error { display: none; margin-top: 12px; color: #9a003f; font-size: 14px; font-weight: 700; }
 .form-error.visible { display: block; }
