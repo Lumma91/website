@@ -183,17 +183,31 @@ body.page-light h2 em { color: #9a0058; }
 }
 .action span { color: #5c5852; font-size: 14px; }
 .action:hover { border-color: #111; }
-.founder-row { display: grid; gap: 16px; margin-top: 28px; align-items: center; }
-@media (min-width: 700px) { .founder-row { grid-template-columns: 140px 1fr; } }
-.founder-row img {
-  width: 120px;
-  height: 156px;
-  object-fit: cover;
-  object-position: center 55%;
-  border-radius: 16px;
+.founder-quote {
+  margin: 40px 0 4px;
+  padding: 0;
+  border: 0;
+  max-width: 34rem;
 }
-.founder-row p { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 4vw, 26px); line-height: 1.35; color: #111; }
-.founder-row span { display: block; margin-top: 10px; font-family: var(--sans); font-style: normal; font-weight: 700; font-size: 14px; }
+.founder-quote p {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(22px, 4.4vw, 28px);
+  line-height: 1.4;
+  color: #111;
+}
+.founder-quote span {
+  display: block;
+  margin-top: 16px;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+}
+body.page-light .close-center { padding-top: clamp(64px, 10vw, 104px); }
+body.page-light .close-center .btn { margin-top: 10px; }
 body.page-light .faq-block details { border-color: rgba(17, 17, 17, 0.1); }
 body.page-light .faq-block summary { color: #111; }
 body.page-light .faq-block summary::after { color: #9a0058; }
