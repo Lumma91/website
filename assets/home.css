@@ -336,23 +336,55 @@ body.menu-open { overflow: hidden; }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 .marquee {
+  --mq-gap: clamp(1.35rem, 2.4vw, 2.15rem);
   margin-top: 22px;
   background: #ccff00;
-  color: #111;
+  color: #080808;
   overflow: hidden;
-  padding: 14px 0;
+  padding: 11px 0 12px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6.5%, #000 93.5%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 6.5%, #000 93.5%, transparent 100%);
 }
 .mq-track {
   display: flex;
   width: max-content;
-  animation: mq 28s linear infinite;
+  animation: mq 78s linear infinite;
 }
 .mq-item {
-  font-weight: 800;
-  font-size: clamp(18px, 4.6vw, 28px);
-  letter-spacing: -0.03em;
+  display: flex;
+  align-items: center;
+  gap: var(--mq-gap);
+  margin: 0;
+  padding: 0 var(--mq-gap) 0 0;
   white-space: nowrap;
-  padding-right: 0.35em;
+  font-size: clamp(13px, 1.15vw, 15.5px);
+  line-height: 1.45;
+}
+.mq-word {
+  flex: 0 0 auto;
+  font-family: var(--sans);
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: 0.18em;
+  text-transform: none;
+}
+.mq-word-serif {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.14em;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+}
+.mq-sep {
+  flex: 0 0 auto;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 0.58em;
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: 0.38;
+  transform: translateY(-0.04em);
 }
 @keyframes mq { to { transform: translateX(-50%); } }
 .reel-block { padding: 28px 0 8px; }
@@ -841,6 +873,29 @@ html.js .rv.is-in { opacity: 1; transform: none; }
   html.js .rv { opacity: 1; transform: none; transition: none; }
   .svc-frame img { transition: none; }
   .stamp svg, .mq-track { animation: none; }
+  .marquee {
+    overflow: visible;
+    padding: 14px var(--pad);
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .mq-track {
+    width: 100%;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    transform: none;
+  }
+  .mq-item {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 0.55rem;
+    padding-right: 0;
+    white-space: normal;
+    max-width: 100%;
+  }
+  .mq-item + .mq-item { display: none; }
+  .mq-word { white-space: nowrap; }
 }
 
 @media (max-width: 700px) {
