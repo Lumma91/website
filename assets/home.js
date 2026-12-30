@@ -55,6 +55,99 @@
     }
   }
 
+  document.querySelectorAll("[data-studio-reel]").forEach(function (frame) {
+    var video = frame.querySelector("video");
+    var soundBtn = frame.querySelector(".reel-sound");
+    var pauseBtn = frame.querySelector(".reel-pause");
+    if (!video) return;
+
+    var userPaused = false;
+    var inView = true;
+
+    video.muted = true;
+    video.defaultMuted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.setAttribute("muted", "");
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+    video.removeAttribute("controls");
+
+    function tryPlay() {
+      if (userPaused || !inView) return;
+      var attempt = video.play();
+      if (attempt && attempt.catch) {
+        attempt.catch(function () {
+          video.muted = true;
+          video.setAttribute("muted", "");
+          syncSound();
+          var retry = video.play();
+          if (retry && retry.catch) retry.catch(function () {});
+        });
+      }
+    }
+
+    function syncPause() {
+      var paused = video.paused;
+      frame.classList.toggle("is-paused", paused);
+      if (pauseBtn) {
+        pauseBtn.setAttribute("aria-label", paused ? pauseBtn.getAttribute("data-play") : pauseBtn.getAttribute("data-pause"));
+      }
+    }
+
+    function syncSound() {
+      var muted = video.muted;
+      frame.classList.toggle("is-unmuted", !muted);
+      if (!soundBtn) return;
+      soundBtn.setAttribute("aria-pressed", muted ? "false" : "true");
+      soundBtn.setAttribute("aria-label", muted ? soundBtn.getAttribute("data-unmute") : soundBtn.getAttribute("data-mute"));
+    }
+
+    if (pauseBtn) {
+      pauseBtn.addEventListener("click", function () {
+        if (video.paused) {
+          userPaused = false;
+          tryPlay();
+        } else {
+          userPaused = true;
+          video.pause();
+        }
+        syncPause();
+      });
+    }
+
+    if (soundBtn) {
+      soundBtn.addEventListener("click", function () {
+        video.muted = !video.muted;
+        if (video.muted) video.setAttribute("muted", "");
+        else video.removeAttribute("muted");
+        if (!userPaused && inView && video.paused) tryPlay();
+        syncSound();
+      });
+    }
+
+    video.addEventListener("play", syncPause);
+    video.addEventListener("pause", syncPause);
+    video.addEventListener("volumechange", syncSound);
+
+    if ("IntersectionObserver" in window) {
+      inView = false;
+      var reelIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          inView = entry.isIntersecting;
+          if (inView) tryPlay();
+          else video.pause();
+        });
+      }, { threshold: 0.35 });
+      reelIo.observe(frame);
+    } else {
+      tryPlay();
+    }
+
+    syncPause();
+    syncSound();
+  });
+
   if (openReel && reel && reelVideo) {
     openReel.addEventListener("click", function () {
       if (typeof reel.showModal === "function") reel.showModal();

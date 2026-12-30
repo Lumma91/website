@@ -338,6 +338,7 @@ body.menu-open { overflow: hidden; }
 .marquee {
   --mq-gap: clamp(1.35rem, 2.4vw, 2.15rem);
   margin-top: 22px;
+  max-width: 100%;
   background: #ccff00;
   color: #080808;
   overflow: hidden;
@@ -389,6 +390,7 @@ body.menu-open { overflow: hidden; }
 @keyframes mq { to { transform: translateX(-50%); } }
 .reel-block { padding: 28px 0 8px; }
 .reel-frame {
+  position: relative;
   margin-top: 14px;
   border-radius: 18px;
   overflow: hidden;
@@ -404,6 +406,41 @@ body.menu-open { overflow: hidden; }
   border: 0;
   background: #000;
 }
+.reel-frame video::-webkit-media-controls,
+.reel-frame video::-webkit-media-controls-start-playback-button,
+.reel-frame video::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+.reel-ui {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  gap: 8px;
+}
+.reel-btn {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(204, 255, 0, 0.5);
+  border-radius: 999px;
+  background: rgba(8, 8, 8, 0.78);
+  color: #ccff00;
+  font-family: var(--sans);
+  cursor: pointer;
+  padding: 0;
+}
+.reel-btn:hover { background: #080808; border-color: #ccff00; }
+.reel-btn svg { width: 16px; height: 16px; display: block; }
+.reel-btn .icon-play,
+.reel-btn .icon-unmuted { display: none; }
+.reel-frame.is-paused .reel-pause .icon-pause { display: none; }
+.reel-frame.is-paused .reel-pause .icon-play { display: block; }
+.reel-frame.is-unmuted .reel-sound .icon-muted { display: none; }
+.reel-frame.is-unmuted .reel-sound .icon-unmuted { display: block; }
 .close-center {
   text-align: center;
   padding: clamp(72px, 12vw, 128px) var(--pad) clamp(56px, 9vw, 96px);
@@ -872,30 +909,8 @@ html.js .rv.is-in { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
   html.js .rv { opacity: 1; transform: none; transition: none; }
   .svc-frame img { transition: none; }
-  .stamp svg, .mq-track { animation: none; }
-  .marquee {
-    overflow: visible;
-    padding: 14px var(--pad);
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-  .mq-track {
-    width: 100%;
-    max-width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
-    transform: none;
-  }
-  .mq-item {
-    flex-wrap: wrap;
-    justify-content: center;
-    row-gap: 0.55rem;
-    padding-right: 0;
-    white-space: normal;
-    max-width: 100%;
-  }
-  .mq-item + .mq-item { display: none; }
-  .mq-word { white-space: nowrap; }
+  .stamp svg { animation: none; }
+  .mq-track { animation: mq 78s linear infinite; }
 }
 
 @media (max-width: 700px) {
