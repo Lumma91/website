@@ -48,7 +48,7 @@ fbq('track', 'PageView');
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/home.css?v=20261230">
 <link rel="stylesheet" href="/assets/pages.css">
 <script type="application/ld+json">
 {
@@ -222,8 +222,18 @@ fbq('track', 'PageView');
     <div class="wrap">
       <p class="kicker">Reel del estudio</p>
       <h2>El estudio, en 48 segundos.</h2>
-      <div class="reel-frame">
-        <video controls playsinline preload="metadata" poster="/assets/images/films-teaser.jpg" src="/assets/video/lumma-teaser-es.mp4"></video>
+      <div class="reel-frame" data-studio-reel>
+        <video autoplay muted loop playsinline webkit-playsinline preload="auto" poster="/assets/images/films-teaser.jpg" src="/assets/video/lumma-teaser-es.mp4"></video>
+        <div class="reel-ui">
+          <button type="button" class="reel-btn reel-pause" aria-label="Pausar el reel" data-pause="Pausar el reel" data-play="Reproducir el reel">
+            <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="0.6" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="0.6" fill="currentColor"/></svg>
+            <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.4v11.2L13.2 8 4 2.4z" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="reel-btn reel-sound" aria-pressed="false" aria-label="Activar sonido" data-unmute="Activar sonido" data-mute="Silenciar">
+            <svg class="icon-muted" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.2 6.1h2.3L8 3.4v9.2L4.5 9.9H2.2V6.1z" fill="currentColor"/><path d="M10.1 6.1 13.4 9.4M13.4 6.1 10.1 9.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <svg class="icon-unmuted" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.2 6.1h2.3L8 3.4v9.2L4.5 9.9H2.2V6.1z" fill="currentColor"/><path d="M10.2 5.4a3.2 3.2 0 0 1 0 5.2M11.8 3.8a5.2 5.2 0 0 1 0 8.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -341,7 +351,7 @@ fbq('track', 'PageView');
   </nav>
   <p class="meta">Miami, FL · <a href="mailto:hello@lummacreative.com">hello@lummacreative.com</a> · © 2026 LUMMA</p>
 </footer>
-<script src="/assets/home.js" defer></script>
+<script src="/assets/home.js?v=20261230" defer></script>
 <script src="/assets/analytics.js" defer></script>
 </body>
 </html>
