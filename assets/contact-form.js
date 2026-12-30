@@ -22,7 +22,11 @@
       errorEl.textContent = "";
     }
 
-    var data = Object.fromEntries(new FormData(form));
+    var formData = new FormData(form);
+    var data = Object.fromEntries(formData);
+    data.tipo = formData.getAll("tipo").map(function (value) {
+      return String(value || "").trim();
+    }).filter(Boolean).join(", ");
     var required = ["nombre", "empresa", "email", "whatsapp", "tipo", "proyecto", "presupuesto"];
     var missing = required.some(function (key) { return !String(data[key] || "").trim(); });
     if (missing) {

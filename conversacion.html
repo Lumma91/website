@@ -207,15 +207,14 @@ fbq('track', 'PageView');
           <div class="field"><label for="empresa">Empresa o marca</label><input id="empresa" name="empresa" type="text" placeholder="Cómo se llama" autocomplete="organization" required></div>
           <div class="field"><label for="whatsapp">WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" placeholder="+1 305…" autocomplete="tel" required></div>
           <div class="field"><label for="enlaces">Web y redes <span style="font-weight:500;letter-spacing:0;text-transform:none">(opcional)</span></label><input id="enlaces" name="enlaces" type="text" placeholder="Pega lo que tengas"></div>
-          <fieldset class="field">
+          <fieldset class="field" aria-required="true">
             <legend>Tipo de proyecto</legend>
             <div class="choices">
-              <label class="choice"><input type="radio" name="tipo" value="Brand film" required> Un film de marca</label>
-              <label class="choice"><input type="radio" name="tipo" value="Cobertura de evento"> Cobertura de un evento</label>
-              <label class="choice"><input type="radio" name="tipo" value="Testimonial dirigido"> Un testimonial dirigido</label>
-              <label class="choice"><input type="radio" name="tipo" value="Campaña de publicidad"> Una campaña de publicidad</label>
-              <label class="choice"><input type="radio" name="tipo" value="Contenido continuo"> Contenido continuo para la marca</label>
-              <label class="choice"><input type="radio" name="tipo" value="Todavia no lo tengo claro"> Todavía no lo tengo claro: quiero empezar por la estrategia</label>
+              <label class="choice"><input type="checkbox" name="tipo" value="Producción audiovisual"> Producción audiovisual</label>
+              <label class="choice"><input type="checkbox" name="tipo" value="Cobertura de evento"> Cobertura de evento</label>
+              <label class="choice"><input type="checkbox" name="tipo" value="Creación de contenidos para redes sociales"> Creación de contenidos para redes sociales</label>
+              <label class="choice"><input type="checkbox" name="tipo" value="Publicidad en medios digitales"> Publicidad en medios digitales</label>
+              <label class="choice"><input type="checkbox" name="tipo" value="Todavía no lo tengo claro"> Todavía no lo tengo claro</label>
             </div>
           </fieldset>
           <div class="field"><label for="proyecto">Qué quieres lograr, por qué ahora y para cuándo</label><textarea id="proyecto" name="proyecto" placeholder="Con dos o tres frases nos basta. Si hay una fecha, dínosla." required></textarea></div>
